@@ -4,3 +4,14 @@
     background-color: black;
     border: 1px solid white !important;
 }
+.cell:first-child {
+    position: relative;
+}
+.active-double {
+    background-image: url("../../assets/svg/x-solid.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.cross {
+    color: red;
+}

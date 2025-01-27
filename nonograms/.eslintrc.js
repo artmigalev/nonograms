@@ -1,6 +1,22 @@
 module.exports = {
-    extends: ['airbnb', 'plugin:prettier/recommended'],
-    rules: {
-        'prettier/prettier': 'error',
+    env: {
+        browser: true,
+        es2021: true,
     },
-}
+
+    extends: ["airbnb", "plugin:prettier/recommended"],
+    parserOptions: {
+        ecmaVersion: 12,
+        sourceType: "module",
+    },
+    rules: {
+        "import/extensions": [
+            "error",
+            "always",
+            {
+                js: "never",
+            },
+        ],
+        "prettier/prettier": "error",
+    },
+};

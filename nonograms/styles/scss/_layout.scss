@@ -13,6 +13,7 @@
             flex-direction: row;
             border-bottom: 1px solid black;
             .cell {
+                cursor: pointer;
                 width: 3rem;
                 height: 3rem;
                 border: 1px solid black;
