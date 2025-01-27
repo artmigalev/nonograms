@@ -1,5 +1,5 @@
 import { Component } from "./component.js";
-import { TABLE } from "./levels/basic.js";
+import { TABLE, winnerPoints, data } from "./levels/basic.js";
 
 const BODY = document.body;
 const main = new Component({ tag: "main", className: "main" });
@@ -7,4 +7,19 @@ const main = new Component({ tag: "main", className: "main" });
 main.append(TABLE);
 
 BODY.appendChild(main.getNode());
-// window.onload = () => {};
+
+document.querySelector(".contactButton").addEventListener("click", () => {
+    console.log(winnerPoints());
+});
+
+window.addEventListener("click", () => {
+    const winners = data.basic.winnersCells;
+    console.log(winners);
+    console.log(
+        "click",
+        winnerPoints(),
+        winners,
+        winnerPoints().join(",") === winners.join(","),
+    );
+    if (winnerPoints().join(",") === winners.join(",")) alert("You win!");
+});

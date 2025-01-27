@@ -83,4 +83,12 @@ for (let r = 0; r <= left.length; r++) {
     TABLE.append(row);
 }
 
-export { TABLE, header, left };
+export function winnerPoints() {
+    const cells = document.querySelectorAll(".cell");
+    const mapPoints = Array.from(cells).map(
+        (cell, i) => cell.classList.contains("active") && i,
+    );
+    return mapPoints.filter((element) => element !== false);
+}
+
+export { TABLE, header, left, data };
