@@ -1,42 +1,42 @@
 {
-  "name": "nonograms",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "lint": "eslint .",
-    "format": "prettier --write .",
-    "lint:fix": "eslint . --fix && prettier --write ."
-  },
-  "eslintConfig": {
-    "extends": [
-      "airbnb",
-      "plugin:prettier/recommended"
-    ],
-    "rules": {
-      "prettier/prettier": "error"
+    "name": "nonograms",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "lint": "eslint .",
+        "format": "prettier --write .",
+        "lint:fix": "eslint . --fix && prettier --write ."
+    },
+    "eslintConfig": {
+        "extends": [
+            "airbnb",
+            "plugin:prettier/recommended"
+        ],
+        "rules": {
+            "prettier/prettier": "error"
+        }
+    },
+    "author": "",
+    "license": "ISC",
+    "prettier": {
+        "printWidth": 80,
+        "tabWidth": 4,
+        "semi": false,
+        "singleQuote": true
+    },
+    "description": "",
+    "dependencies": {
+        "eslint": "^8.57.1",
+        "prettier-eslint": "^16.3.0"
+    },
+    "devDependencies": {
+        "eslint-config-airbnb": "^19.0.4",
+        "eslint-config-prettier": "^10.0.1",
+        "eslint-plugin-import": "^2.31.0",
+        "eslint-plugin-jsx-a11y": "^6.10.2",
+        "eslint-plugin-prettier": "^5.2.3",
+        "eslint-plugin-react": "^7.37.4",
+        "eslint-plugin-react-hooks": "^4.6.2",
+        "prettier": "^3.4.2"
     }
-  },
-  "author": "",
-  "license": "ISC",
-  "prettier": {
-    "printWidth": 80,
-    "tabWidth": 4,
-    "semi": false,
-    "singleQuote": true
-  },
-  "description": "",
-  "dependencies": {
-    "eslint": "^8.57.1",
-    "prettier-eslint": "^16.3.0"
-  },
-  "devDependencies": {
-    "eslint-config-airbnb": "^19.0.4",
-    "eslint-config-prettier": "^10.0.1",
-    "eslint-plugin-import": "^2.31.0",
-    "eslint-plugin-jsx-a11y": "^6.10.2",
-    "eslint-plugin-prettier": "^5.2.3",
-    "eslint-plugin-react": "^7.37.4",
-    "eslint-plugin-react-hooks": "^4.6.2",
-    "prettier": "^3.4.2"
-  }
 }

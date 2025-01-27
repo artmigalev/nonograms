@@ -1,61 +1,61 @@
 html {
-  font-size: 10px;
-  font-family: "Roboto", sans-serif;
+    font-size: 10px;
+    font-family: 'Roboto', sans-serif;
 }
 html body {
-  width: 100vw;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 * {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
 
 /* From Uiverse.io by e-coders */
 .active {
-  background-color: black;
-  border: 1px solid white !important;
+    background-color: black;
+    border: 1px solid white !important;
 }
 
 .main {
-  background-color: #f4e9c0;
+    background-color: #f4e9c0;
 }
 .main .table {
-  width: 100%;
-  height: 100%;
-  border: 3px solid black;
+    width: 100%;
+    height: 100%;
+    border: 3px solid black;
 }
 .main .table .row {
-  width: 100%;
-  display: flex;
-  flex-direction: row;
-  border-bottom: 1px solid black;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid black;
 }
 .main .table .row .cell {
-  width: 3rem;
-  height: 3rem;
-  border: 1px solid black;
-  text-align: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.4rem;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid black;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.4rem;
 }
 .main .table .row .cell:first-child {
-  border-right: 4px solid black;
+    border-right: 4px solid black;
 }
 .main .table .row .cell-duplex {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .main .table .row:first-child {
-  border-bottom: 4px solid black;
+    border-bottom: 4px solid black;
 }

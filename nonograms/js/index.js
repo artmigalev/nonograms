@@ -1,9 +1,10 @@
-import { Component } from './component.js';
-import { TABLE } from './levels/basic.js';
+import { Component } from './component'
+import { TABLE } from './levels/basic'
 
-const main = new Component({ tag: 'main', className: 'main' });
-console.log('run');
-main.append(TABLE);
+const BODY = document.body
+const main = new Component({ tag: 'main', className: 'main' })
+// console.log('run')
+main.append(TABLE)
 
-document.body.appendChild(main.getNode());
-window.onload = () => {};
+BODY.appendChild(main.getNode())
+// window.onload = () => {};
