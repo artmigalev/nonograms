@@ -1,6 +1,6 @@
 class Component {
-    #node = null;
-    #childNode = [];
+    node = null;
+    childNode = [];
     constructor(
         { tag = "div", className = "", text = "", id = "" },
         ...childNode
