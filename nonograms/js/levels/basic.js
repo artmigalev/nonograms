@@ -16,25 +16,14 @@ for (let r = 0; r <= left.length; r++) {
         const cell = new Component({ tag: "div", className: "cell" });
         cell.addListener("click", () => {
             const cls = cell.node.classList;
-            console.log(Array.from(cls));
+
             if (
                 Array.from(cls).every(
                     (element) =>
                         element !== "left-side" && element !== "header",
                 )
             ) {
-                if (cls.contains("active")) {
-                    cell.toggleClass("active");
-                    cell.toggleClass("active-double");
-                } else if (cls.contains("active-double")) {
-                    cell.toggleClass("active-double");
-                } else {
-                    cell.toggleClass("active");
-                }
-            } else {
-                if (!cls.contains("cell-duplex")) {
-                    cell.toggleClass("cross");
-                }
+                cell.toggleClass("active");
             }
         });
         if (r === 0) {
@@ -51,9 +40,7 @@ for (let r = 0; r <= left.length; r++) {
                         className: "header-text",
                         text: element,
                     });
-                    text.addListener("click", () => {
-                        text.toggleClass("cross");
-                    });
+
                     cell.append(text);
                 });
             } else {
@@ -69,9 +56,7 @@ for (let r = 0; r <= left.length; r++) {
                         className: "header-text",
                         text: element,
                     });
-                    text.addListener("click", () => {
-                        text.toggleClass("cross");
-                    });
+
                     cell.append(text);
                 });
             } else {
@@ -81,14 +66,6 @@ for (let r = 0; r <= left.length; r++) {
         row.append(cell);
     }
     TABLE.append(row);
-}
-
-export function winnerPoints() {
-    const cells = document.querySelectorAll(".cell");
-    const mapPoints = Array.from(cells).map(
-        (cell, i) => cell.classList.contains("active") && i,
-    );
-    return mapPoints.filter((element) => element !== false);
 }
 
 export { TABLE, header, left, data };
