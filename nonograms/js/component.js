@@ -19,7 +19,7 @@ class Component {
     }
 
     append(child) {
-        this.#childNode.push(child);
+        this.childNode.push(child);
         this.node.append(child.getNode());
     }
     appendChildren(childNode) {
@@ -36,7 +36,7 @@ class Component {
         return this.node;
     }
     getChild() {
-        return this.#childNode;
+        return this.childNode;
     }
     setText(content) {
         this.node.textContent = content;
@@ -48,10 +48,10 @@ class Component {
         this.node.setAttribute(attr, val);
     }
     removeChildren() {
-        this.#childNode.forEach((child) => {
+        this.childNode.forEach((child) => {
             child.destroy();
         });
-        this.#childNode.length = 0;
+        this.childNode.length = 0;
     }
     remove() {
         this.removeChildren();
