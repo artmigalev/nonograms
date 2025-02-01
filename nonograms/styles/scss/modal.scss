@@ -1,0 +1,15 @@
+.modal-dialog {
+    .modal-content {
+        border-radius: 5px;
+        background-color: white;
+        .modal-body {
+            .dropdown {
+                .dropdown-menu {
+                    li {
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+}

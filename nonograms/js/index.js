@@ -1,18 +1,21 @@
-import { Component } from "./component.js";
-import checkingTable from "./functions.js";
-import { TABLE, data } from "./levels/basic.js";
+import { myModal } from "./modal.js";
 
-const BODY = document.body;
-const main = new Component({ tag: "main", className: "main" });
-main.append(TABLE);
+// import checkingTable from "./functions.js";
 
-BODY.appendChild(main.getNode());
+export const BODY = document.body;
 
-window.addEventListener("click", () => {
-    const winnerCells = data.basic.winnersCells;
-    if (checkingTable().length === winnerCells.length) {
-        checkingTable().every((_, i, arr) => arr[i] === winnerCells[i])
-            ? alert("Отлично! Вы решили нонограмму!")
-            : false;
-    }
+myModal.show();
+window.addEventListener("load", () => {
+    console.log("Страница полностью загружена");
 });
+
+// window.addEventListener("click", () => {
+//     const winnerCells = data.basic.winnersCells;
+//     if (checkingTable().length === winnerCells.length) {
+//         checkingTable().every((_, i, arr) => arr[i] === winnerCells[i])
+//             ? alert("Отлично! Вы решили нонограмму!")
+//             : false;
+//     }
+// });
+
+// export { myModal };

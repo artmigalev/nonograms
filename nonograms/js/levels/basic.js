@@ -1,4 +1,5 @@
 import { Component } from "../component.js";
+import { BODY } from "../index.js";
 async function getData() {
     let response = await fetch("assets/data.json");
     return response.json();
@@ -6,9 +7,9 @@ async function getData() {
 const data = await getData();
 
 //-----------       GENERATE TABLE       -----------//
-
-const header = data.basic.header;
-const left = data.basic.left;
+const main = new Component({ tag: "main", className: "main" });
+const header = data.basic.header[0];
+const left = data.basic.left[1];
 const TABLE = new Component({ tag: "div", className: "table" });
 for (let r = 0; r <= left.length; r++) {
     const row = new Component({ tag: "div", className: "row" });
@@ -67,5 +68,6 @@ for (let r = 0; r <= left.length; r++) {
     }
     TABLE.append(row);
 }
-
-export { TABLE, header, left, data };
+main.append(TABLE);
+// BODY.appendChild(main.getNode());
+export { header, left, data, main };

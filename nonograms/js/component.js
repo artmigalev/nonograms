@@ -45,7 +45,15 @@ class Component {
         this.node.classList.toggle(className);
     }
     setAttributes(attr, val) {
-        this.node.setAttribute(attr, val);
+        arguments.length < 2
+            ? Object.entries(attr).forEach((a) => {
+                  this.node.setAttribute(a[0], a[1]);
+              })
+            : this.node.setAttribute(attr, val);
+    }
+    destroy() {
+        this.removeChildren();
+        this.node.remove();
     }
     removeChildren() {
         this.childNode.forEach((child) => {
