@@ -1,5 +1,5 @@
 import "../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js";
-import { render } from "./functions.js";
+import { getLevel, render } from "./functions.js";
 
 const firstModal = {
     classes: ["modal", "fade"],
@@ -70,8 +70,22 @@ const firstModal = {
                                             class: "dropdown-item",
                                             attribute: { type: "button" },
                                             text: "Basic",
-                                            onClick: () => {
-                                                myModal.hide();
+                                            onClick: (event) => {
+                                                const level = event.target;
+                                                document
+                                                    .querySelectorAll(".active")
+                                                    .forEach((item) => {
+                                                        item.classList.remove(
+                                                            "active",
+                                                        );
+                                                    });
+                                                level.classList.toggle(
+                                                    "active",
+                                                );
+                                                document.getElementById(
+                                                    "dropdownMenu2",
+                                                ).textContent =
+                                                    level.textContent;
                                             },
                                         },
                                     },
@@ -82,8 +96,22 @@ const firstModal = {
                                             class: "dropdown-item",
                                             text: "Advanced",
                                             attribute: { type: "button" },
-                                            onClick: () => {
-                                                myModal.hide();
+                                            onClick: (event) => {
+                                                const level = event.target;
+                                                document
+                                                    .querySelectorAll(".active")
+                                                    .forEach((item) => {
+                                                        item.classList.remove(
+                                                            "active",
+                                                        );
+                                                    });
+                                                level.classList.toggle(
+                                                    "active",
+                                                );
+                                                document.getElementById(
+                                                    "dropdownMenu2",
+                                                ).textContent =
+                                                    level.textContent;
                                             },
                                         },
                                     },
@@ -96,8 +124,22 @@ const firstModal = {
 
                                             attribute: { type: "button" },
 
-                                            onClick: () => {
-                                                myModal.hide();
+                                            onClick: (event) => {
+                                                const level = event.target;
+                                                document
+                                                    .querySelectorAll(".active")
+                                                    .forEach((item) => {
+                                                        item.classList.remove(
+                                                            "active",
+                                                        );
+                                                    });
+                                                level.classList.toggle(
+                                                    "active",
+                                                );
+                                                document.getElementById(
+                                                    "dropdownMenu2",
+                                                ).textContent =
+                                                    level.textContent;
                                             },
                                         },
                                     },
@@ -119,7 +161,10 @@ const firstModal = {
                             classes: ["btn", "btn-primary"],
                             text: "Start".toUpperCase(),
                             onClick: () => {
-                                myModal.hide();
+                                getLevel(
+                                    document.getElementById("dropdownMenu2")
+                                        .textContent,
+                                );
                             },
                         },
                     ],

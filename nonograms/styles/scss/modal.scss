@@ -1,5 +1,8 @@
 .modal-dialog {
+    justify-content: center;
     .modal-content {
+        max-width: 80%;
+
         border-radius: 5px;
         background-color: white;
         .modal-body {
@@ -7,6 +10,32 @@
                 .dropdown-menu {
                     li {
                         cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+}
+#modalCards {
+    .modal-dialog {
+        justify-content: center;
+        .modal-content {
+            max-width: 80%;
+            .modal-body {
+                display: flex;
+                flex-direction: row;
+                .card {
+                    width: 18rem;
+                    .card-img-top {
+                        width: 100%;
+                        height: 70%;
+                    }
+                    .card-body {
+                        .btn {
+                            position: relative;
+                            left: 0;
+                            bottom: 0;
+                        }
                     }
                 }
             }

@@ -1,7 +1,34 @@
+.modal-dialog {
+  justify-content: center;
+}
 .modal-dialog .modal-content {
-    border-radius: 5px;
-    background-color: white;
+  max-width: 80%;
+  border-radius: 5px;
+  background-color: white;
 }
 .modal-dialog .modal-content .modal-body .dropdown .dropdown-menu li {
-    cursor: pointer;
+  cursor: pointer;
+}
+
+#modalCards .modal-dialog {
+  justify-content: center;
+}
+#modalCards .modal-dialog .modal-content {
+  max-width: 80%;
+}
+#modalCards .modal-dialog .modal-content .modal-body {
+  display: flex;
+  flex-direction: row;
+}
+#modalCards .modal-dialog .modal-content .modal-body .card {
+  width: 18rem;
+}
+#modalCards .modal-dialog .modal-content .modal-body .card .card-img-top {
+  width: 100%;
+  height: 70%;
+}
+#modalCards .modal-dialog .modal-content .modal-body .card .card-body .btn {
+  position: relative;
+  left: 0;
+  bottom: 0;
 }

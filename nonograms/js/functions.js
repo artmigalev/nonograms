@@ -1,6 +1,7 @@
-// import bootstrap from "bootstrap/dist/js/bootstrap.bundle.min.js";
-import { Component, Button } from "./component.js";
+import { Component, Button, Img } from "./component.js";
+import { selectNonogram } from "./levels/advance.js";
 import { main } from "./levels/basic.js";
+import { myModal } from "./modal.js";
 
 function checkingTable() {
     const cells = document.querySelectorAll(".cell");
@@ -13,25 +14,32 @@ function checkingTable() {
 export default checkingTable;
 
 const getLevel = (level) => {
-    switch (level) {
+    switch (level.toLowerCase()) {
         case "basic":
+            myModal.hide();
             document.body.appendChild(main.getNode());
+
             break;
         case "advanced":
+            myModal.hide();
+
+            selectNonogram.show();
             break;
         case "expert":
             break;
         default:
+            alert("Такого уровня не существует");
             break;
     }
 };
 
 function render(obj) {
-    const modal = new Component({ tag: obj.tag });
     function setPropperty(prop) {
         let node;
         if (prop.tag === "button") {
             node = new Button({ tag: "button" });
+        } else if (prop.tag === "img") {
+            node = new Img({ tag: "img" });
         } else {
             node = new Component({ tag: prop.tag ? prop.tag : "div" });
         }
@@ -77,8 +85,19 @@ function render(obj) {
         }
         return node;
     }
-    modal.append(setPropperty(obj));
+    const modal = setPropperty(obj);
     return modal;
 }
 
-export { getLevel, render };
+function getDataIndex(event) {
+    if (event.target.classList.contains("btn")) {
+        const card = event.target.closest(".card");
+        const parent = card.parentElement;
+        const index = Array.from(parent.children).indexOf(card);
+        console.log(index);
+        return index + 1;
+    }
+    return false;
+}
+
+export { getLevel, render, getDataIndex };
